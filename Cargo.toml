@@ -1,0 +1,19 @@
+[package]
+name = "super-camera"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.92"
+
+[dependencies]
+adw = { package = "libadwaita", version = "0.9", features = ["v1_7"] }
+anyhow = "1"
+gst = { package = "gstreamer", version = "0.25" }
+gst-app = { package = "gstreamer-app", version = "0.25" }
+gtk = { package = "gtk4", version = "0.11", features = ["v4_14"] }
+image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }
+libc = "0.2"
+ort = { version = "=2.0.0-rc.15", default-features = false, features = ["std", "load-dynamic", "api-23"] }
+rqrr = "0.11"
+
+[dev-dependencies]
+qrcode = { version = "0.14", default-features = false }

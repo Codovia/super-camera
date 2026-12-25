@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Super Camera
+Comment=Photos, video, scanning and effects for your webcam
+Exec=@BIN@/super-camera
+Icon=io.github.supercamera.SuperCamera
+Categories=GNOME;GTK;AudioVideo;Video;
+Keywords=webcam;photo;video;scan;QR;
+StartupNotify=true
