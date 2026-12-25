@@ -3,6 +3,7 @@ name = "super-camera"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.92"
+license = "MIT"
 
 [dependencies]
 adw = { package = "libadwaita", version = "0.9", features = ["v1_7"] }

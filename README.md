@@ -121,3 +121,7 @@ Both models are included in `models/`, together with their licences.
 |---|---|---|---|
 | `selfie_segmentation_landscape.onnx` | Finds the person | [Google MediaPipe, ONNX version by onnx-community](https://huggingface.co/onnx-community/mediapipe_selfie_segmentation_landscape) | [Apache-2.0](models/LICENSE-selfie-segmentation) |
 | `face_detection_yunet_2023mar.onnx` | Finds faces | [YuNet from OpenCV Zoo](https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet) | [MIT](models/LICENSE-yunet) |
+
+## Licence
+
+Super Camera is released under the [MIT licence](LICENSE). The AI models keep their own licences, listed above.
